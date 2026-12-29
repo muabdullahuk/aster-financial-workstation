@@ -57,3 +57,7 @@ Keep databases, portfolio records and credentials outside Git. See [scope and ac
 - [Software licence](LICENSE) · [Third-party notices](docs/NOTICES.md)
 
 Local source is MIT licensed. Provider information remains subject to its original terms. Optional integrations require separate verification and, where applicable, entitlements. No purchases or public deployment were made.
+
+## Offline browser check
+
+With Playwright and Chrome installed, run `python tests/offline_browser.py`. Set CHROMIUM to the executable path if Chrome is outside the default search path. The test creates a temporary ledger and launches the local service without provider workers. It checks the option calculator, a fictional purchase including its fee, persistence after a reload, and navigation to health and help. This check makes no claim about live feed availability.
