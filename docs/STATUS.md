@@ -2,7 +2,7 @@
 
 ## Acceptance boundary
 
-This is the first operational release of the workstation. Rows below classify the entire requested module, including the outstanding scope, even when individual functions passed tests. Full master requirements are preserved in REQUIREMENTS.md. All further data rights and subscription costs require a separate decision before activation.
+This is the first operational release of the workstation. Rows below classify the entire requested module, including the outstanding scope, even when individual functions passed tests. REQUIREMENTS.md maps the core functions to offline acceptance checks. All further data rights and subscription costs require a separate decision before activation.
 
 | Requested module | Status | Delivered or verified evidence | Outstanding acceptance work |
 |---|---|---|---|
