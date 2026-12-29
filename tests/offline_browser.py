@@ -53,7 +53,7 @@ def exercise(page):
     page.locator("#entry button").click()
     page.get_by_text("100.5", exact=True).first.wait_for()
     page.reload()
-    page.wait_for_function("document.getElementById('connection').textContent.includes('SERIES RETRIEVED')")
+    page.locator("#connection").filter(has_text="SERIES RETRIEVED").wait_for()
     command("PORT", "Portfolio ledger")
     page.get_by_text("100.5", exact=True).first.wait_for()
     command("HEALTH", "System health")
