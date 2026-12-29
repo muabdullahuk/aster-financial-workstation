@@ -32,3 +32,9 @@ python3 tests/browser_smoke.py
 ```
 
 Set CHROMIUM to use an already-installed compatible executable. The browser test copies the database into a temporary directory and submits its test transactions there. Run against a newly populated, non-personal cache for predictable starting preferences and holdings. The test reports the observed stream status explicitly. CI configuration runs the local deterministic suite; network audits are separate.
+
+## Current automated checks
+
+The core workflow uses Chrome with a new database, then checks Docker Compose configuration and an isolated image with external networking disabled. The browser test skips provider workers. The container test verifies database initialisation under the image's non-root account.
+
+Run **Live provider verification** manually to check remote services. It creates disposable state and runs the REST and stream tests independently of normal commits. Results describe access from the runner at the recorded time. A blocked venue or unavailable upstream service still fails the live check. A successful offline suite does not establish that a price is current.
