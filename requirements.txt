@@ -1,0 +1,2 @@
+# Backend WebSocket relay; core REST, UI, analytics and ledger use the Python stdlib.
+websockets==16.0

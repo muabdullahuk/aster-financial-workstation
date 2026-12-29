@@ -1,0 +1,10 @@
+PASS initial overview and chart
+PASS conversion, watchlist persistence and CSV export
+WebSocket observation: LIVE RELAY · 15:19:04 UTC
+PASS candlesticks and cost-adjusted backtest
+PASS option model
+PASS journal submission and cost basis in isolated database
+PASS dated portfolio valuation and return alignment
+PASS alert persistence
+PASS matched Apple financial statements and primary filing evidence
+PASS series filter, official filings, macro, yields, press releases, health, help and mobile width

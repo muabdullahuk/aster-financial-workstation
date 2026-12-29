@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#10140f" />
+    <title>Aster | Financial workstation</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="/" class="brand" aria-label="Aster home"
+        ><span class="mark">✳</span>ASTER</a
+      ><span class="deskLabel">FINANCIAL WORKSTATION</span>
+      <form id="commands">
+        <label for="cmd">⌕</label
+        ><input
+          id="cmd"
+          list="suggest"
+          aria-label="Terminal command"
+          placeholder="Find an instrument or enter a command"
+          autocomplete="off"
+        /><datalist id="suggest"></datalist><kbd>/</kbd>
+      </form>
+      <time id="clock"></time>
+    </header>
+    <div class="frame">
+      <aside>
+        <div class="eyebrow">WORKSPACE</div>
+        <nav id="nav"></nav>
+        <div class="asidefoot">
+          <span class="dot"></span> Private desk<br /><small
+            >Local deployment</small
+          >
+        </div>
+      </aside>
+      <main>
+        <div class="topline">
+          <span>RESEARCH DESK &nbsp; / &nbsp; <b id="crumb"></b></span
+          ><span id="connection">Connecting</span>
+        </div>
+        <div id="error" role="status"></div>
+        <div id="view"><h1>Opening workstation…</h1></div>
+      </main>
+    </div>
+    <footer>
+      <span>ASTER &nbsp; / &nbsp; PERSONAL TERMINAL</span
+      ><span>UTC observations &nbsp; · &nbsp; London desk</span>
+    </footer>
+  </body>
+</html>

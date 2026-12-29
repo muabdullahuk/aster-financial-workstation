@@ -1,0 +1,37 @@
+test_atomic_csv_pattern (test_accounting.Marking.test_atomic_csv_pattern) ... ok
+test_marks_asof_and_missing_values (test_accounting.Marking.test_marks_asof_and_missing_values) ... ok
+test_technical_on_linear_series (test_accounting.Marking.test_technical_on_linear_series) ... ok
+test_backtest_fills (test_core.Maths.test_backtest_fills) ... ok
+test_black_scholes_reference (test_core.Maths.test_black_scholes_reference) ... ok
+test_bond_par_and_derivatives (test_core.Maths.test_bond_par_and_derivatives) ... ok
+test_dcf_perpetuity (test_core.Maths.test_dcf_perpetuity) ... ok
+test_drawdown_vol (test_core.Maths.test_drawdown_vol) ... ok
+test_pair_matching (test_core.Maths.test_pair_matching) ... ok
+test_alert_catchup_and_stale_cache (test_core.State.test_alert_catchup_and_stale_cache) ... WARNING:root:['BTCUSDT'] TimeoutError: isolated test
+ok
+test_avg_cost_replay_and_rollback (test_core.State.test_avg_cost_replay_and_rollback) ... ok
+test_conflicting_replay (test_core.State.test_conflicting_replay) ... ok
+test_http_security (test_core.State.test_http_security) ... 127.0.0.1 - - [25/Nov/2026 15:18:51] "GET /api/series/GBPUSD HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:18:51] "GET / HTTP/1.1" 403 -
+127.0.0.1 - - [25/Nov/2026 15:18:51] "POST /api/alerts HTTP/1.1" 403 -
+127.0.0.1 - - [25/Nov/2026 15:18:51] "GET /../.env HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 15:18:51] "POST /api/model/dcf HTTP/1.1" 400 -
+ok
+test_fx_alignment (test_core.Validation.test_fx_alignment) ... ok
+test_guessed_model_source_rejected (test_core.Validation.test_guessed_model_source_rejected) ... ok
+test_invalid_candle (test_core.Validation.test_invalid_candle) ... ok
+test_invalid_observations (test_core.Validation.test_invalid_observations) ... ok
+test_missing_model (test_core.Validation.test_missing_model) ... ok
+test_registrant_mismatch (test_core.Validation.test_registrant_mismatch) ... ok
+test_unfinished_candle (test_core.Validation.test_unfinished_candle) ... ok
+test_annual_fact_restatement (test_release.ReleaseChecks.test_annual_fact_restatement) ... ok
+test_backup_has_correct_ledger_version (test_release.ReleaseChecks.test_backup_has_correct_ledger_version) ... ok
+test_gap_rejects_backtest (test_release.ReleaseChecks.test_gap_rejects_backtest) ... ok
+test_newer_db_rejected (test_release.ReleaseChecks.test_newer_db_rejected) ... ok
+test_option_independent_quadrature (test_release.ReleaseChecks.test_option_independent_quadrature) ... ok
+test_stream_deduplication (test_release.ReleaseChecks.test_stream_deduplication) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.575s
+
+OK

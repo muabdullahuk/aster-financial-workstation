@@ -1,0 +1,21 @@
+services:
+  terminal:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${ASTER_PORT:-8765}:${ASTER_PORT:-8765}"
+    environment:
+      ASTER_PORT: ${ASTER_PORT:-8765}
+      ASTER_SEC_CONTACT: ${ASTER_SEC_CONTACT:-}
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - aster-state:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,urllib.request;urllib.request.urlopen('http://127.0.0.1:'+os.getenv('ASTER_PORT','8765')+'/api/series/GBPUSD',timeout=4)"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+volumes:
+  aster-state:

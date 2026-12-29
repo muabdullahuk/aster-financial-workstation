@@ -1,0 +1,3 @@
+BTCUSDT PASS connected event millis 1795619652862 age seconds 0.34
+ETHUSDT PASS connected event millis 1795619653016 age seconds 0.18
+SOLUSDT PASS connected event millis 1795619653001 age seconds 0.2
