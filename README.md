@@ -1,10 +1,18 @@
 # Aster Financial Workstation
 
-A private financial research terminal for a UK-based personal desk. Aster connects directly to financial publishers and an exchange, validates results and stores a timestamped local cache. This release includes live Binance trades, historical market research, portfolio accounting and analytical models. The complete institutional specification is tracked in [the release register](docs/STATUS.md).
+Aster is a local Python and SQLite application for valuing securities, recording trades and studying market data. The desk keeps the observation date, retrieval time and source with each series. This matters when a freshly downloaded observation is already several months old.
+
+## Check a valuation offline
+
+![Aster calculating a European call and put from the same five inputs](docs/example.png)
+
+Enter `OPTIONS` and set the spot and strike to 100, time to one year, the continuously compounded rate to 0.05 and annual volatility to 0.20. With zero dividends the call is **10.450584** and the put is **5.573526**. Their difference, 4.877058, agrees to six decimal places with 100 − 100 × exp(−0.05).
+
+The [offline browser test](tests/offline_browser.py) also books two fictional units at 100 with a total fee of 1. It checks that the average cost of 100.50 survives a page reload. The test runs against a temporary database with network feeds disabled. [Provider checks](docs/TESTING.md) are separate.
 
 ## Launch
 
-From the repository root, run the following in a terminal. Use a separate port if the gilt research app is already running.
+From the repository root, run the following in a terminal. If port 8765 is occupied, run `ASTER_PORT=8766 python app.py` in a Linux shell and open `http://127.0.0.1:8766`.
 
 ```bash
 python3 -m venv .venv
@@ -13,7 +21,7 @@ python -m pip install -r requirements.txt
 python app.py
 ```
 
-Open **http://127.0.0.1:8765**. Use Python 3.11 or newer. On Windows, create the environment with `py -3 -m venv .venv`, then run `.venv\Scripts\python -m pip install -r requirements.txt` and `.venv\Scripts\python app.py`. On a Chromebook, run the Linux commands in its Linux development environment. No key, subscription, cloud service or user account is required for the standard desk. Python can run the application without installing the relay dependency; other feeds and the direct browser socket still operate. First launch retrieves the publisher data. Leave the server running while using the terminal.
+The default address is **http://127.0.0.1:8765**. Use Python 3.11 or newer. On Windows, create the environment with `py -3 -m venv .venv`, then run `.venv\Scripts\python -m pip install -r requirements.txt` and `.venv\Scripts\python app.py`. On a Chromebook, run the Linux commands in its Linux development environment. No key, subscription, cloud service or user account is required for the standard desk. Python can run the application without installing the relay dependency; other feeds and the direct browser socket still operate. First launch retrieves the publisher data. Leave the server running while using the terminal.
 
 ## Try the desk
 
